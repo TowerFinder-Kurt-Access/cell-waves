@@ -35,3 +35,7 @@ pnpm-debug.log*
 .cache
 .parcel-cache
 .eslintcache
+
+# tooling
+.codegraph
+.playwright-cli

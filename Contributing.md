@@ -13,7 +13,7 @@ git clone https://github.com/TowerFinder-Kurt-Access/cell-waves.git
 cd cell-waves
 ```
 
-3. Install dependencies (Bun required, `node >=22.12.0`):
+3. Install dependencies (Bun required, `node >=26.0.0`):
 
 ```bash
 bun install
