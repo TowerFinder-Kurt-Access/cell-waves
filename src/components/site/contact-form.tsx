@@ -42,6 +42,9 @@ export function ContactForm({ locale }: { locale: Locale }) {
       }
       form.reset()
       window.gtag?.("event", "generate_lead", { currency: "CAD" })
+      window.gtag?.("event", "conversion", {
+        send_to: "AW-18622157086/ilifCO3z78cdEJ6i3q9F",
+      })
       setStatus("sent")
     } catch {
       setErrorMessage(t.networkError)
