@@ -25,6 +25,12 @@ Before entering any negotiation, understanding what your land is truly worth in 
 - **Ask for Rent Escalators:** Secure a clause that increases rent over time, protecting your income from inflation and ensuring long-term value.
 - **Get Everything in Writing:** Verbal agreements mean little in these contracts-ensure every negotiated term is clearly stated in the final lease document.
 
+## How to Negotiate a Cell Tower Lease Buyout
+
+If you’ve received a lump-sum offer for your cell tower lease, ask the buyer what the offer covers and how they calculated it. Compare the offer with the rent you’d give up, including any scheduled rent increases. Review what access, easement, and equipment expansion rights the buyer is asking for and how long those rights would last. Use that comparison to decide which terms to counter and what price would make the buyout worthwhile.
+
+Cell Waves Canada helps property owners compare a lump-sum offer with keeping their lease income and identify terms to negotiate. Learn more about our [cell tower lease buyout consulting](/services/wireless-lease-buyout-available/).
+
 **Finalizing Your Cell Tower Lease Agreement**
 
 - Once you’ve negotiated the terms of your cell tower lease, it’s time to seal the deal. However, finalizing the agreement requires careful attention to detail to ensure that everything you’ve discussed is accurately captured in the lease contract. This includes reviewing the entire document for any unclear language or potentially unfavorable clauses that could affect you down the line.
