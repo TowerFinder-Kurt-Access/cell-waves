@@ -30,6 +30,12 @@ function loadGoogleAnalytics() {
   }
   window.gtag("js", new Date())
   window.gtag("config", GA4_ID)
+    window.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" })
+
+  const tagManager = document.createElement("script")
+  tagManager.async = true
+  tagManager.src = "https://www.googletagmanager.com/gtm.js?id=GTM-KR3JSQ6B"
+  document.head.appendChild(tagManager)
 }
 
 function trackPhoneClick() {
