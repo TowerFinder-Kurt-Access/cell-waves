@@ -50,6 +50,8 @@ These experts specialize in helping landowners maximize the value of their lease
 - **Appraisers:**  
 Understanding the value of your land with a cell tower installed can give you a benchmark to work with during negotiations. An appraiser can help you get a fair market value for your property, ensuring your lease rate is competitive.
 
+If you’ve received a lump-sum offer, our [cell tower lease buyout consulting](/services/wireless-lease-buyout-available/) can help you compare it with keeping your lease income.
+
 **Final Thoughts: Take Control of Your Cell Tower Lease**
 
 Your land is valuable, and a cell tower lease is a key asset. By being proactive, doing your research, and enlisting expert help when needed, you can ensure that you’re maximizing the potential of your agreement. Don’t settle for standard terms-take control of your lease and unlock higher income potential. For more resources and tips on optimizing your cell tower lease, visit [Cell Waves](https://cell-waves.ca/). With the right knowledge and approach, you can turn your cell tower lease into a long-term financial advantage.
