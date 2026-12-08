@@ -25,8 +25,9 @@ function loadGoogleAnalytics() {
   script.id = "ga4-script"
   document.head.appendChild(script)
   window.dataLayer = window.dataLayer || []
-  window.gtag = (...args: unknown[]) => {
-    window.dataLayer!.push(args)
+   window.gtag = function gtag() {
+    window.dataLayer?.push(arguments)
+  
   }
   window.gtag("js", new Date())
   window.gtag("config", GA4_ID)
