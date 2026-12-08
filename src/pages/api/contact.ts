@@ -1,13 +1,7 @@
 import type { APIRoute } from "astro"
 
-// Hard-coded for testing. The test sender only delivers to the Resend account owner.
-// After verifying a domain at resend.com/domains, set SENDER to that domain and RECIPIENT
-// to the real inbox (kurtdenzel51@gmail.com).
-const RECIPIENT = "bretth@slvtechnical.com"
-
-// Test sender Resend allows without domain verification; delivers to the account owner only.
-// The email address inside <> is required; swap it for a verified domain once available.
-const SENDER = "Cell Waves Canada <onboarding@resend.dev>"
+const RECIPIENT = "info@cell-waves.ca"
+const SENDER = "Cell Waves Canada <inquiries@notify.cell-waves.ca>"
 
 // ponytail: in-memory rate limit. Vercel serverless instances are ephemeral, so this bounds
 // spam per warm instance, not globally. Swap for Upstash Ratelimit + Redis when traffic
