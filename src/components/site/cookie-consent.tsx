@@ -31,6 +31,7 @@ function loadGoogleAnalytics() {
   }
   window.gtag("js", new Date())
   window.gtag("config", GA4_ID)
+  window.gtag("config", "AW-18622157086")
     window.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" })
 
   const tagManager = document.createElement("script")
